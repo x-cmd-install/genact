@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,261 · **Forks**: 500 · **Open issues**: 68 · **Contributors**: 35
+- **Stars**: 12,262 · **Forks**: 500 · **Open issues**: 68 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-05 | 0 | 2 | 1 | 1 | 1 | 2 |
-| 90d | 2026-09-05 | 1 | 4 | 1 | 1 | 1 | 7 |
-| last180d | 2026-06-07 | 1 | 6 | 2 | 2 | 1 | 12 |
-| 360d | 2025-12-09 | 3 | 14 | 3 | 6 | 3 | 45 |
-| last720d | 2024-12-14 | 3 | 26 | 3 | 10 | 4 | 87 |
+| 30d | 2026-11-05 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-06 | 0 | 2 | 1 | 1 | 1 | 2 |
+| 90d | 2026-09-06 | 1 | 4 | 1 | 1 | 1 | 7 |
+| last180d | 2026-06-08 | 1 | 6 | 2 | 2 | 1 | 12 |
+| 360d | 2025-12-10 | 3 | 14 | 3 | 6 | 3 | 45 |
+| last720d | 2024-12-15 | 3 | 26 | 3 | 10 | 4 | 87 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for genact lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:02:41Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:49:47Z._
