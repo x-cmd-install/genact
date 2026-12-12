@@ -1,10 +1,23 @@
-- repo: scoop
-  subrepo: main
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: genact
   binname: genact
   visiblename: genact
   version: 1.6.0
-  origversion: null
+  origversion: 1.6.0-1
   status: newest
+  summary: A nonsense activity generator
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: genact
+  binname: genact
+  visiblename: genact
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: A nonsense activity generator
   licenses:
     - MIT
 - repo: alpine_edge
@@ -105,28 +118,6 @@
   summary: A nonsense activity generator
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: genact
-  binname: genact
-  visiblename: genact
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: A nonsense activity generator
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: genact
-  binname: genact
-  visiblename: genact
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: A nonsense activity generator
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: genact
   visiblename: genact
@@ -182,6 +173,17 @@
     - novalkun@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: genact
+  visiblename: genact
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Nonsense activity generator
+  maintainers:
+    - novalkun@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: genact
   visiblename: genact
@@ -191,6 +193,15 @@
   summary: Nonsense activity generator
   maintainers:
     - novalkun@gmail.com
+  licenses:
+    - MIT
+- repo: scoop
+  subrepo: main
+  binname: genact
+  visiblename: genact
+  version: 1.6.0
+  origversion: null
+  status: newest
   licenses:
     - MIT
 - repo: void_x86_64
