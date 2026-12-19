@@ -1,23 +1,23 @@
-- repo: manjaro_testing
-  subrepo: extra
+- repo: nix_stable_25_05
   srcname: genact
-  binname: genact
   visiblename: genact
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: A nonsense activity generator
+  version: 1.4.2
+  origversion: null
+  status: outdated
+  summary: Nonsense activity generator
+  maintainers:
+    - figsoda@pm.me
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: nix_stable_25_11
   srcname: genact
-  binname: genact
   visiblename: genact
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: A nonsense activity generator
+  version: 1.4.2
+  origversion: null
+  status: outdated
+  summary: Nonsense activity generator
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -72,7 +72,7 @@
   binname: genact
   visiblename: games/genact
   version: 1.6.0
-  origversion: 1.6.0_1
+  origversion: 1.6.0_2
   status: newest
   summary: Nonsense activity generator
   maintainers:
@@ -118,6 +118,28 @@
   summary: A nonsense activity generator
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: genact
+  binname: genact
+  visiblename: genact
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: A nonsense activity generator
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: genact
+  binname: genact
+  visiblename: genact
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: newest
+  summary: A nonsense activity generator
+  licenses:
+    - MIT
 - repo: nix_stable_24_05
   srcname: genact
   visiblename: genact
@@ -138,28 +160,6 @@
   summary: Nonsense activity generator
   maintainers:
     - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: genact
-  visiblename: genact
-  version: 1.4.2
-  origversion: null
-  status: outdated
-  summary: Nonsense activity generator
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: genact
-  visiblename: genact
-  version: 1.4.2
-  origversion: null
-  status: outdated
-  summary: Nonsense activity generator
-  maintainers:
-    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: nix_stable_26_05
