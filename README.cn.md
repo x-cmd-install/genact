@@ -24,16 +24,6 @@ x install genact
 | Html | 20 | 0 | 3 | 1 |
 | Css | 11 | 0 | 2 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.2 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (1/10) — Found 2/13 approved changesets -- score normalized to 1
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/svenstaro/genact>
@@ -48,7 +38,7 @@ x install genact
 
 ## 流行度
 
-- **Star**: 12,340 · **Fork**: 499 · **开放 issue**: 68 · **贡献者**: 35
+- **Star**: 12,341 · **Fork**: 498 · **开放 issue**: 68 · **贡献者**: 35
 
 ## 累计统计
 
@@ -58,12 +48,12 @@ x install genact
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 1 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 2 | 6 | 1 | 1 | 1 |
-| 90d | 2026-09-29 | 1 | 3 | 6 | 1 | 1 | 2 |
-| last180d | 2026-07-01 | 1 | 5 | 7 | 2 | 1 | 11 |
-| 360d | 2026-01-02 | 3 | 13 | 8 | 6 | 3 | 44 |
-| last720d | 2025-01-07 | 3 | 25 | 8 | 10 | 4 | 85 |
+| 30d | 2026-11-29 | 0 | 1 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 0 | 2 | 6 | 1 | 1 | 1 |
+| 90d | 2026-09-30 | 1 | 3 | 6 | 1 | 1 | 2 |
+| last180d | 2026-07-02 | 1 | 5 | 6 | 2 | 1 | 11 |
+| 360d | 2026-01-03 | 3 | 13 | 8 | 6 | 3 | 44 |
+| last720d | 2025-01-08 | 3 | 25 | 8 | 10 | 4 | 85 |
 
 ## Release 资产
 
@@ -89,4 +79,4 @@ genact 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:27:38Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:12:48Z._
