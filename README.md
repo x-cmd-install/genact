@@ -38,7 +38,7 @@ Total: **3,299** lines of code across **34** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,341 · **Forks**: 498 · **Open issues**: 68 · **Contributors**: 35
+- **Stars**: 12,343 · **Forks**: 498 · **Open issues**: 68 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **3,299** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 2 | 6 | 1 | 1 | 1 |
-| 90d | 2026-09-30 | 1 | 3 | 6 | 1 | 1 | 2 |
-| last180d | 2026-07-02 | 1 | 5 | 6 | 2 | 1 | 11 |
-| 360d | 2026-01-03 | 3 | 13 | 8 | 6 | 3 | 44 |
-| last720d | 2025-01-08 | 3 | 25 | 8 | 10 | 4 | 85 |
+| 30d | 2026-11-30 | 0 | 1 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 2 | 6 | 1 | 1 | 1 |
+| 90d | 2026-10-01 | 1 | 2 | 6 | 1 | 1 | 2 |
+| last180d | 2026-07-03 | 1 | 5 | 6 | 2 | 1 | 11 |
+| 360d | 2026-01-04 | 3 | 13 | 8 | 6 | 3 | 44 |
+| last720d | 2025-01-09 | 3 | 25 | 8 | 10 | 4 | 85 |
 
 ## Release assets
 
@@ -70,6 +70,18 @@ Total: **3,299** lines of code across **34** files in the top 5 languages.
 | [genact-1.6.0-x86_64-unknown-linux-gnu](https://github.com/svenstaro/genact/releases/download/v1.6.0/genact-1.6.0-x86_64-unknown-linux-gnu) | 1.5 MiB | `native/linux/x64/glibc` |
 | [genact-1.6.0-x86_64-unknown-linux-musl](https://github.com/svenstaro/genact/releases/download/v1.6.0/genact-1.6.0-x86_64-unknown-linux-musl) | 1.6 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/genact). **15** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.6.0` | ✅ latest |
+| Homebrew | `1.6.0` | ✅ latest |
+| Nix unstable | `1.6.0` | ✅ latest |
+| Void | `1.6.0` | ✅ latest |
+| Alpine edge | `1.6.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for genact lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `genact` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +91,4 @@ Install metadata for genact lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:12:47Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:21:54Z._
